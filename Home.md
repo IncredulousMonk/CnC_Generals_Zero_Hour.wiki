@@ -9,10 +9,7 @@ A frame grab from the logo movie:
 ## Main menu
 The main menu screen:
 
-[[images/MainMenuLinux.png]]
+[[images/ShellMap.png]]
 
-I have to work out why the button transparency isn't working. I'm using Arial_Bold.ttf from msttcorefonts for the button font. It looks a bit different from the Windows Arial font, but I think it looks okay.
+You can see the "shell map" behind the menu. At the moment it's just a fixed-camera view of the textured height map. A lot more work will be required to fully render the map.
 
-Here is the corresponding screenshot from the Windows version (using -noshellmap to disable the background gameplay):
-
-[[images/MainMenuWindows.png]]
